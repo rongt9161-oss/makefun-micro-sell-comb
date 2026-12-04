@@ -2,6 +2,9 @@
 [![rank](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/rongt9161-oss/makefun-micro-sell-comb/rank.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
 [![reward](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/rongt9161-oss/makefun-micro-sell-comb/reward.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
 
-# Sell a Comb to a Bald Man in One Line
+# Sell a Comb to a Bald Man in One Line — entry
 
-Entry for the make.fun bounty [Sell a Comb to a Bald Man in One Line](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da). `main.py` (Python 3.13, standard library only) writes the entry text to `/output/entry.txt`.
+Entry for the make.fun bounty **"Sell a Comb to a Bald Man in One Line"**
+(competition `u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da`).
+
+`main.py` (Python 3.13, stdlib only) writes the entry text to `/output/entry.txt`.
